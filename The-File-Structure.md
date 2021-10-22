@@ -1,5 +1,5 @@
 The Plugin Boilerplate is organised in the following Files, inside the respective Folders
-
+```
 ├── LICENSE.txt
 ├── README.txt
 ├── admin
@@ -32,5 +32,5 @@ The Plugin Boilerplate is organised in the following Files, inside the respectiv
     │   └── plugin-name-public.js
     └── partials
         └── plugin-name-public-display.php
-
+```
 The Folder and File Names are compatible/follow the WP/CP coding guidelines, so when you validate the code with WPCS no flags are risen.
