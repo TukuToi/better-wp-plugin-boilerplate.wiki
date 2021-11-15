@@ -1,5 +1,3 @@
-# `add_filter` and `add_action`
-
 To hook into the flow of code using `add_filter` and `add_action` when working with the Better Plugin Boilerplate, of course you can use use the standard `add_filter` or `add_action` syntax. However since everything is Object Oriented Code, you will have to pass an array with Class and Method as second argument to the hooks, instead of just a function to add.
 
 To make that easier, the Plugin provides a class, which handles this for you, and thus you can use always the same and easy to remember syntax, passing the Object and Method instead of an array of Class and Method when adding a hook.
