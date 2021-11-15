@@ -6,6 +6,12 @@ To make that easier, the Plugin provides a class, which handles this for you, an
 
 ---
 
+### Remove Filters or Actions
+
+To _remove_ filters or actions added with the plugins specific way, you can _not_ use the WordPress or ClassicPress "classic" approach, but must use the `remove_action` and `remove_filter` of the `Plugin_Name_Loader` Class. 
+
+---
+
 ### Examples
 
 **The conventional way in WordPress or ClassicPress OOP code**
@@ -16,13 +22,9 @@ To make that easier, the Plugin provides a class, which handles this for you, an
 1. Inside a Class `add_filter( 'the_hook', $this, 'method' );` (or `self`)
 2. Outside a Class `add_filter( 'the_hook', $object, 'method' );` (where `$object` describes an instance of `The_Class()`)
 
----
-
-### Remove Filters or Actions
-
-To _remove_ filters or actions added with the plugins specific way, you can _not_ use the WordPress or ClassicPress "classic" approach, but must use its own `remove_action` and `remove_filter` methods:
-1. Remove an action with `remove_action( 'the_hook', 'The_Class', 'the_method' );`
-2. Remove a filter with `remove_filter( 'the_hook', 'The_Class', 'the_method' );`
+**Remove filters and actions added with the Plugin**
+3. Remove an action with `remove_action( 'the_hook', 'The_Class', 'the_method' );`
+4. Remove a filter with `remove_filter( 'the_hook', 'The_Class', 'the_method' );`
 
 ---
 
