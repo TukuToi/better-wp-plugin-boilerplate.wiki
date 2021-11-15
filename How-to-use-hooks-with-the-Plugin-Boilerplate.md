@@ -4,7 +4,8 @@ To make that easier, the Plugin provides a class, which handles this for you, an
 
 ---
 
-Example:
+### Examples
+
 **The conventional way in WordPress or ClassicPress OOP code**
 1. Inside a Class `add_filter( 'the_hook', array( $this, 'the_method') );`
 2. Outside a Class add_filter( 'the_hook', array( new The_Class(), 'slide' ) );
