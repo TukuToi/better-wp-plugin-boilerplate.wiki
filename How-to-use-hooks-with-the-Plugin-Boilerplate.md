@@ -11,8 +11,8 @@ To make that easier, the Plugin provides a class, which handles this for you, an
 2. Outside a Class `add_filter( 'the_hook', array( new The_Class(), 'slide' ) );`
 
 **With the Better Plugin Boilerplate**
-1. Inside a Class `add_filter( 'the_hook', $this, 'method' );`// or `self`
-2. Outside a Class `add_filter( 'the_hook', $object, 'method' );` // where $object describes an instance of `The_Class()`
+1. Inside a Class `add_filter( 'the_hook', $this, 'method' );` (or `self`)
+2. Outside a Class `add_filter( 'the_hook', $object, 'method' );` (where `$object` describes an instance of `The_Class()`)
 
 ---
 
