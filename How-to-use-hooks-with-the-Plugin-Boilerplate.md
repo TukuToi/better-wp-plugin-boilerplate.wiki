@@ -24,4 +24,7 @@ To _remove_ filters or actions added with the plugins specific way, you can _not
 1. Remove an action with `remove_action( 'the_hook', 'The_Class', 'the_method' );`
 2. Remove a filter with `remove_filter( 'the_hook', 'The_Class', 'the_method' );`
 
-ℹ️ Both the plugins `add_` and `remove_` (filter and action) methods are members of the `Plugin_Name_Loader` Class, so you need to instantiate that class first to use them.
+---
+
+ℹ️ 
+Both the plugins `add_` and `remove_` (filter and action) methods are members of the `Plugin_Name_Loader` Class, so you need to instantiate that class first to use them.
